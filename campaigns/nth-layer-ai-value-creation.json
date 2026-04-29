@@ -1,0 +1,81 @@
+{
+  "id": "nth-layer",
+  "name": "Nth Layer — AI Value Creation for PE-backed Companies",
+  "description": "Find PE operating partners, portco CEOs, and transformation leads who are actively working on AI-driven value creation in portfolio companies.",
+  "offer": "Nth Layer embeds AI strategy and workflow automation into PE-backed businesses to accelerate EBITDA expansion. We work at the intersection of product, operations, and AI — directly with portco leadership teams.",
+  "targetPersonas": [
+    {
+      "titles": ["Operating Partner", "VP Operations", "Head of Value Creation"],
+      "seniority": ["VP", "Director", "C-suite"],
+      "mustHaveKeywords": ["private equity", "portfolio", "operations"]
+    },
+    {
+      "titles": ["CEO", "Chief Executive Officer", "Managing Director"],
+      "seniority": ["C-suite", "Founder"],
+      "mustHaveKeywords": []
+    },
+    {
+      "titles": ["Chief Transformation Officer", "Head of Digital Transformation", "VP Digital"],
+      "seniority": ["C-suite", "VP", "Head of"],
+      "mustHaveKeywords": ["transformation", "digital"]
+    },
+    {
+      "titles": ["Chief Product Officer", "VP Product", "Head of Product"],
+      "seniority": ["C-suite", "VP", "Head of"],
+      "mustHaveKeywords": ["product"]
+    }
+  ],
+  "targetCompanies": {
+    "minHeadcount": 100,
+    "maxHeadcount": 10000,
+    "fundingStages": ["PE-backed", "Private Equity", "Buyout", "Growth Equity"],
+    "industries": ["B2B SaaS", "services", "manufacturing", "logistics", "healthcare"],
+    "excludeIndustries": ["consumer", "retail", "D2C"],
+    "mustHaveKeywords": []
+  },
+  "painSignals": [
+    { "phrase": "AI strategy", "weight": 0.8, "category": "ai-strategy" },
+    { "phrase": "value creation", "weight": 0.9, "category": "pe-value-creation" },
+    { "phrase": "EBITDA improvement", "weight": 1.0, "category": "pe-value-creation" },
+    { "phrase": "portco", "weight": 0.9, "category": "pe-value-creation" },
+    { "phrase": "portfolio company", "weight": 0.9, "category": "pe-value-creation" },
+    { "phrase": "operational efficiency", "weight": 0.8, "category": "pe-value-creation" },
+    { "phrase": "workflow automation", "weight": 0.8, "category": "automation" },
+    { "phrase": "AI transformation", "weight": 0.9, "category": "ai-strategy" },
+    { "phrase": "digital transformation", "weight": 0.7, "category": "ai-strategy" },
+    { "phrase": "AI roadmap", "weight": 0.8, "category": "ai-strategy" },
+    { "phrase": "ROI on AI", "weight": 0.9, "category": "ai-strategy" },
+    { "phrase": "cost reduction", "weight": 0.7, "category": "pe-value-creation" },
+    { "phrase": "margin improvement", "weight": 0.8, "category": "pe-value-creation" },
+    { "phrase": "scale operations", "weight": 0.7, "category": "automation" },
+    { "phrase": "process automation", "weight": 0.7, "category": "automation" }
+  ],
+  "searchSeeds": [
+    {
+      "topic": "PE value creation via AI",
+      "keywords": ["PE value creation", "portco AI", "operating partner AI", "EBITDA AI"],
+      "booleanQuery": "\"value creation\" AND (\"AI\" OR \"artificial intelligence\") AND (\"portfolio\" OR \"portco\")"
+    },
+    {
+      "topic": "AI transformation in B2B",
+      "keywords": ["AI transformation", "AI strategy", "AI roadmap", "ROI on AI"],
+      "booleanQuery": "\"AI strategy\" OR \"AI transformation\" OR \"ROI on AI\" OR \"AI roadmap\""
+    },
+    {
+      "topic": "Workflow automation",
+      "keywords": ["workflow automation", "process automation", "operational efficiency"],
+      "booleanQuery": "\"workflow automation\" OR \"process automation\" OR \"operational efficiency\""
+    }
+  ],
+  "messagingGuidelines": {
+    "tone": "Executive peer, thoughtful, insight-led. Reference their specific context. No buzzwords.",
+    "neverUse": ["--", "quick question", "I hope this finds you", "synergy", "leverage", "circle back", "touch base"],
+    "alwaysPersonalise": ["first_name", "company", "signal_category"],
+    "maxDmLength": 400,
+    "maxCommentLength": 200,
+    "senderName": "Matthew",
+    "senderTitle": "Nth Layer",
+    "callToAction": "Happy to share what we've seen work — worth a conversation?"
+  },
+  "createdAt": "2026-04-29T00:00:00.000Z"
+}

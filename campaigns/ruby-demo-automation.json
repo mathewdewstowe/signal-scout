@@ -1,0 +1,88 @@
+{
+  "id": "ruby",
+  "name": "Ruby — AI Demo Automation",
+  "description": "Find sales leaders who feel the pain of prospects falling through the cracks before AE handoff, or who can't scale demo capacity.",
+  "offer": "Ruby is a real-time, human-like AI avatar at Sonesse.ai that delivers personalised, interactive demos before a prospect ever reaches an AE. Trained on your best Gong demos. Not a clickable walkthrough — a live conversation that adapts in real time.",
+  "targetPersonas": [
+    {
+      "titles": ["VP Sales", "Head of Sales", "CRO", "Chief Revenue Officer", "VP Revenue"],
+      "seniority": ["VP", "C-suite"],
+      "mustHaveKeywords": ["sales", "revenue"]
+    },
+    {
+      "titles": ["Head of Sales Enablement", "Sales Enablement Manager", "Director of Enablement"],
+      "seniority": ["Director", "Head of", "Manager"],
+      "mustHaveKeywords": ["enablement"]
+    },
+    {
+      "titles": ["Director of RevOps", "VP RevOps", "Revenue Operations"],
+      "seniority": ["Director", "VP"],
+      "mustHaveKeywords": ["revenue", "ops"]
+    },
+    {
+      "titles": ["Head of Solutions Engineering", "Director of Solutions Engineering"],
+      "seniority": ["Director", "Head of"],
+      "mustHaveKeywords": ["solutions", "pre-sales"]
+    },
+    {
+      "titles": ["Product Marketing Manager", "Head of Product Marketing"],
+      "seniority": ["Manager", "Head of"],
+      "mustHaveKeywords": ["marketing", "product"]
+    }
+  ],
+  "targetCompanies": {
+    "minHeadcount": 50,
+    "maxHeadcount": 5000,
+    "fundingStages": ["Series A", "Series B", "Series C", "Growth", "Public"],
+    "industries": ["SaaS", "B2B software", "fintech", "HR tech", "sales tech"],
+    "excludeIndustries": ["agency", "consulting", "recruitment"],
+    "mustHaveKeywords": []
+  },
+  "painSignals": [
+    { "phrase": "prospects falling through", "weight": 1.0, "category": "pipeline-leak" },
+    { "phrase": "not AE-ready", "weight": 0.9, "category": "pipeline-leak" },
+    { "phrase": "too many demos", "weight": 0.9, "category": "sales-capacity" },
+    { "phrase": "demo capacity", "weight": 0.9, "category": "sales-capacity" },
+    { "phrase": "AE time", "weight": 0.8, "category": "sales-capacity" },
+    { "phrase": "qualify before", "weight": 0.8, "category": "qualification" },
+    { "phrase": "top of funnel", "weight": 0.7, "category": "pipeline-leak" },
+    { "phrase": "generic demo", "weight": 0.8, "category": "demo-quality" },
+    { "phrase": "demo doesn't convert", "weight": 0.9, "category": "demo-quality" },
+    { "phrase": "personalised demo", "weight": 0.7, "category": "demo-quality" },
+    { "phrase": "interactive demo", "weight": 0.7, "category": "demo-quality" },
+    { "phrase": "pipeline leak", "weight": 1.0, "category": "pipeline-leak" },
+    { "phrase": "inbound not converting", "weight": 0.9, "category": "pipeline-leak" },
+    { "phrase": "SDR to AE handoff", "weight": 0.9, "category": "pipeline-leak" },
+    { "phrase": "scale demos", "weight": 0.8, "category": "sales-capacity" },
+    { "phrase": "AI sales", "weight": 0.6, "category": "demo-quality" },
+    { "phrase": "self-serve demo", "weight": 0.7, "category": "demo-quality" }
+  ],
+  "searchSeeds": [
+    {
+      "topic": "Demo conversion pain",
+      "keywords": ["demo doesn't convert", "demo capacity", "AE bottleneck", "scale demos"],
+      "booleanQuery": "\"demo capacity\" OR \"scale demos\" OR \"AE bottleneck\" OR \"not AE-ready\""
+    },
+    {
+      "topic": "Pipeline leak",
+      "keywords": ["pipeline leak", "top of funnel", "prospect falling off", "inbound not converting"],
+      "booleanQuery": "\"pipeline leak\" OR \"top of funnel\" OR \"prospects not converting\""
+    },
+    {
+      "topic": "AI in sales",
+      "keywords": ["AI sales automation", "AI avatar", "AI demo", "interactive demo"],
+      "booleanQuery": "\"AI avatar\" OR \"AI demo\" OR \"interactive demo\" OR \"AI-led demo\""
+    }
+  ],
+  "messagingGuidelines": {
+    "tone": "Direct, peer-to-peer, no fluff. Ask a provocative question. Not a pitch.",
+    "neverUse": ["--", "quick question", "I hope this finds you", "synergy", "leveraging", "circle back"],
+    "alwaysPersonalise": ["first_name", "signal_category"],
+    "maxDmLength": 350,
+    "maxCommentLength": 160,
+    "senderName": "Matthew",
+    "senderTitle": "Co-founder, Sonesse.ai",
+    "callToAction": "Worth 15 mins?"
+  },
+  "createdAt": "2026-04-29T00:00:00.000Z"
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "post-nth-001",
+    "url": "https://www.linkedin.com/posts/nth-sample-001",
+    "author": {
+      "name": "David Harrington",
+      "linkedinUrl": "https://www.linkedin.com/in/davidharrington-pe",
+      "title": "Operating Partner",
+      "company": "Summit Growth Partners",
+      "connectionDegree": "2nd"
+    },
+    "content": "Three years ago, 'AI strategy' in our portcos meant adding a chatbot to the website. Today it means fundamentally rethinking the operating model. The PE firms creating the most EBITDA improvement from AI aren't the ones who bought the most tools — they're the ones who rebuilt the workflows first. Big difference.",
+    "postedAt": "2026-04-28T08:00:00.000Z",
+    "likeCount": 142,
+    "commentCount": 24,
+    "repostCount": 11,
+    "comments": [
+      {
+        "id": "comment-nth-001-a",
+        "author": {
+          "name": "Rachel Okonkwo",
+          "linkedinUrl": "https://www.linkedin.com/in/rachelokonkwo",
+          "title": "Chief Transformation Officer",
+          "company": "Apex Industrial Holdings",
+          "connectionDegree": "2nd"
+        },
+        "text": "Exactly right. We've seen portfolios spend six figures on AI tools with zero ROI on AI because the underlying processes were never fixed. Workflow automation has to come before the AI layer, not after.",
+        "postedAt": "2026-04-28T09:15:00.000Z",
+        "likeCount": 31,
+        "replies": []
+      },
+      {
+        "id": "comment-nth-001-b",
+        "author": {
+          "name": "Ben Thorpe",
+          "linkedinUrl": "https://www.linkedin.com/in/benthorpe-ceo",
+          "title": "CEO",
+          "company": "Meridian Services Group",
+          "connectionDegree": "1st"
+        },
+        "text": "Managing a portco through this right now. The AI roadmap question comes up every board meeting. Biggest blocker isn't the tech — it's knowing where to start without burning capital on experiments.",
+        "postedAt": "2026-04-28T10:00:00.000Z",
+        "likeCount": 27,
+        "replies": []
+      }
+    ],
+    "likers": [
+      {
+        "name": "Clare Stephenson",
+        "linkedinUrl": "https://www.linkedin.com/in/clarestephenson-vp",
+        "title": "VP Operations",
+        "company": "Vertex Capital portfolio",
+        "connectionDegree": "2nd"
+      }
+    ]
+  }
+]

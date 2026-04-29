@@ -1,0 +1,97 @@
+[
+  {
+    "id": "post-001",
+    "url": "https://www.linkedin.com/posts/sample-001",
+    "author": {
+      "name": "Sarah Chen",
+      "linkedinUrl": "https://www.linkedin.com/in/sarah-chen-vpsales",
+      "title": "VP Sales",
+      "company": "Acme SaaS",
+      "connectionDegree": "2nd"
+    },
+    "content": "Hot take: most B2B demos never convert because they're generic. The prospect gets the same 30-minute walkthrough as everyone else. We've been experimenting with interactive demos that adapt to the prospect's use case — early results are compelling. AE time is too expensive to waste on demos that weren't going to close anyway.",
+    "postedAt": "2026-04-28T09:00:00.000Z",
+    "likeCount": 87,
+    "commentCount": 12,
+    "repostCount": 3,
+    "comments": [
+      {
+        "id": "comment-001-a",
+        "author": {
+          "name": "James Okafor",
+          "linkedinUrl": "https://www.linkedin.com/in/jamesokafor",
+          "title": "Head of Sales Enablement",
+          "company": "GrowthStack",
+          "connectionDegree": "2nd"
+        },
+        "text": "Totally agree. We did the math last quarter — 40% of demo slots were wasted on prospects that weren't AE-ready. The top-of-funnel qualification problem is real.",
+        "postedAt": "2026-04-28T10:15:00.000Z",
+        "likeCount": 14,
+        "replies": []
+      },
+      {
+        "id": "comment-001-b",
+        "author": {
+          "name": "Priya Nair",
+          "linkedinUrl": "https://www.linkedin.com/in/priyanair-revops",
+          "title": "Director of RevOps",
+          "company": "DataBridge",
+          "connectionDegree": "1st"
+        },
+        "text": "The SDR to AE handoff is where it breaks down for us. Prospect is warm but not sales-qualified, so they just fall off. No nurture, no re-engage.",
+        "postedAt": "2026-04-28T11:30:00.000Z",
+        "likeCount": 22,
+        "replies": []
+      }
+    ],
+    "likers": [
+      {
+        "name": "Tom Whitfield",
+        "linkedinUrl": "https://www.linkedin.com/in/tomwhitfield",
+        "title": "CRO",
+        "company": "Nexus Platforms",
+        "connectionDegree": "2nd"
+      },
+      {
+        "name": "Alice Berg",
+        "linkedinUrl": "https://www.linkedin.com/in/aliceberg",
+        "title": "Head of Solutions Engineering",
+        "company": "CloudPilot",
+        "connectionDegree": "3rd"
+      }
+    ]
+  },
+  {
+    "id": "post-002",
+    "url": "https://www.linkedin.com/posts/sample-002",
+    "author": {
+      "name": "Marcus Webb",
+      "linkedinUrl": "https://www.linkedin.com/in/marcuswebb",
+      "title": "VP Revenue",
+      "company": "SalesPulse",
+      "connectionDegree": "2nd"
+    },
+    "content": "Scale demos without scaling headcount — that's the problem nobody has solved well yet. We tried self-serve product tours but they don't convert. Interactive demos require SE time. The unit economics just don't work past Series B.",
+    "postedAt": "2026-04-27T14:00:00.000Z",
+    "likeCount": 63,
+    "commentCount": 8,
+    "repostCount": 5,
+    "comments": [
+      {
+        "id": "comment-002-a",
+        "author": {
+          "name": "Fatima Al-Rashid",
+          "linkedinUrl": "https://www.linkedin.com/in/fatimaAR",
+          "title": "Sales Enablement Manager",
+          "company": "EnableIQ",
+          "connectionDegree": "2nd"
+        },
+        "text": "This is the demo capacity problem in a nutshell. We've looked at every tool out there and nothing really solves it. The self-serve demos feel generic, the live demos don't scale.",
+        "postedAt": "2026-04-27T15:00:00.000Z",
+        "likeCount": 18,
+        "replies": []
+      }
+    ],
+    "likers": []
+  }
+]
